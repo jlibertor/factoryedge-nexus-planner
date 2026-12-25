@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "factoryedge-nexus": {
+      "type": "http",
+      "url": "https://nexus.factoryedge.com/mcp"
+    }
+  }
+}
