@@ -4,7 +4,7 @@ Find out which job needs a late purchase line and whether a customer promise is 
 
 ## Connect
 
-You need an existing Nexus account, organization approval for external AI and permission to read the relevant records. Connect to the [Nexus service](https://www.factoryedge.com/integrations/claude/) in Claude, sign in on nexus.factoryedge.com and check the account and organization before allowing read access. Never paste passwords or access tokens into chat. If you already connected the same service, reuse that connection.
+You need an existing Nexus account, organization approval for external AI and permission to read the relevant records. Follow the [setup guide](https://www.factoryedge.com/integrations/claude/setup/) to connect in Claude. Sign in on nexus.factoryedge.com and check the account and organization before allowing read access. Never paste passwords or access tokens into chat. If you already connected the same service, check that connection before adding another.
 
 ## Ask the planner
 
@@ -16,7 +16,7 @@ The skill cannot reschedule work, contact suppliers or change orders. A material
 
 ## Privacy and help
 
-Claude receives the tool inputs and authorized results used in your conversation. Follow your company's data-sharing rules. In Nexus, go to **AI Assistants → My connections** to disconnect. This stops future reads under that authorization. Prior conversations may retain results. Contact [FactoryEdge support](mailto:support@factoryedge.com) with the time and a brief description of any problem. Leave out credentials and sensitive records.
+Claude receives the tool inputs and authorized results used in your conversation. Review the [connector privacy notice](https://www.factoryedge.com/integrations/claude/privacy/) and follow your company's data-sharing rules. In Nexus, go to **AI Assistants → My connections** to disconnect. This stops future reads under that authorization. Prior conversations may retain results. Contact [FactoryEdge support](mailto:support@factoryedge.com) with the time and a brief description of any problem. Leave out credentials and sensitive records.
 
 ## License
 
