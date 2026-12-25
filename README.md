@@ -22,4 +22,4 @@ Claude receives the tool inputs and authorized results used in your conversation
 
 ## License
 
-The [MIT license](LICENSE) covers the planner instructions, reference material, README and configuration files. The FactoryEdge gear in `.claude-plugin/icon.png` is a brand asset excluded from the MIT license. No rights to company data or trademarks are included. Access to the hosted Nexus service requires a separate account.
+The [MIT license](LICENSE) covers the planner instructions, reference material, README and configuration files. The FactoryEdge gear logo is excluded from the MIT license. No rights to company data or trademarks are included. Access to the hosted Nexus service requires a separate account.
