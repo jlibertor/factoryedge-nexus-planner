@@ -1,12 +1,15 @@
 {
   "name": "factoryedge-nexus-planner",
   "displayName": "FactoryEdge Nexus Planner",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "icon": "./.claude-plugin/icon.png",
   "privacyPolicyUrl": "https://www.factoryedge.com/integrations/claude/privacy/",
   "license": "MIT",
   "description": "Trace late purchase lines to material needs, work orders and customer commitments in FactoryEdge Nexus.",
   "author": { "name": "FactoryEdge" },
   "homepage": "https://www.factoryedge.com/integrations/claude/",
+  "supportUrl": "https://www.factoryedge.com/integrations/claude/setup/",
+  "documentationUrl": "https://www.factoryedge.com/integrations/claude/setup/",
+  "repository": "https://github.com/jlibertor/factoryedge-nexus-planner",
   "keywords": ["manufacturing", "purchasing", "material-planning", "mrp"]
 }
