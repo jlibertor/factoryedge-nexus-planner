@@ -17,3 +17,7 @@ The skill cannot reschedule work, contact suppliers or change orders. A material
 ## Privacy and help
 
 Claude receives the tool inputs and authorized results used in your conversation. Follow your company's data-sharing rules. In Nexus, go to **AI Assistants → My connections** to disconnect. This stops future reads under that authorization. Prior conversations may retain results. Contact [FactoryEdge support](mailto:support@factoryedge.com) with the time and a brief description of any problem. Leave out credentials and sensitive records.
+
+## License
+
+The [MIT license](LICENSE) covers the files in this plugin. Access to the hosted Nexus service requires a separate account. No rights to company data or trademarks are included.
