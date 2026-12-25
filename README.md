@@ -8,6 +8,8 @@ You need an existing Nexus account, organization approval for external AI and pe
 
 ## Ask the planner
 
+In a standard Claude chat, type `/`, select `nexus-planner` and ask your question. If Claude says the command is unavailable, open a new standard chat and check that the plugin is enabled. A reply from the connector alone can still answer questions without running the planner skill.
+
 > Our PO 428, line 2, moved from Tuesday to Friday this week. Which jobs and customer orders are at risk? Show the evidence.
 
 Replace the example with your own PO, line and date range. If the order has several matching lines, identify the one you mean. The brief should show the plan date, material deadline, shortage, linked customer demand and one next check.
