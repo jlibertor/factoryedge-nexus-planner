@@ -1,7 +1,7 @@
 {
   "name": "factoryedge-nexus-planner",
   "displayName": "FactoryEdge Nexus Planner",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "license": "MIT",
   "description": "Trace late purchase lines to material needs, work orders and customer commitments in FactoryEdge Nexus.",
   "author": { "name": "FactoryEdge" },
