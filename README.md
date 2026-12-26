@@ -4,6 +4,8 @@
 
 FactoryEdge Nexus Planner brings AI-powered material requirements planning (MRP) into Claude, turning complex supply and demand relationships into clear, actionable manufacturing intelligence.
 
+**[Discover FactoryEdge Nexus — Request a Demo](https://www.factoryedge.com/integrations/claude/?utm_source=github&utm_medium=referral&utm_campaign=claude_marketplace&utm_content=nexus_planner_readme)**
+
 A supplier moves delivery from Tuesday to Friday. Two production jobs need the same component on Wednesday. One has enough inventory. The other is six parts short, putting a customer commitment at risk.
 
 Nexus Planner brings that distinction into focus.
