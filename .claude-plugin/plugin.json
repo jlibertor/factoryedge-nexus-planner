@@ -5,7 +5,7 @@
   "icon": "./.claude-plugin/icon.png",
   "privacyPolicyUrl": "https://www.factoryedge.com/integrations/claude/privacy/",
   "license": "MIT",
-  "description": "Trace late purchase lines to material needs, work orders and customer commitments in FactoryEdge Nexus.",
+  "description": "Stay ahead of material shortages, supplier delays and delivery risks. Know which jobs are covered, which orders are at risk and where to act first.",
   "author": { "name": "FactoryEdge" },
   "homepage": "https://www.factoryedge.com/integrations/claude/?utm_source=anthropic&utm_medium=referral&utm_campaign=claude_marketplace&utm_content=nexus_planner",
   "supportUrl": "https://www.factoryedge.com/integrations/claude/setup/",

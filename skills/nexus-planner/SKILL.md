@@ -1,6 +1,6 @@
 ---
 name: nexus-planner
-description: Investigate a late purchase order or material shortage in FactoryEdge Nexus and trace the affected work orders and customer promises. Use for a planner briefing about a specific PO line or job.
+description: Trace supplier delays and material shortages across purchasing, production and customer orders. Get a focused planning brief with affected jobs, quantities, critical dates and your next priority.
 ---
 
 # Trace a material shortage

@@ -1,6 +1,24 @@
 # FactoryEdge Nexus Planner
 
-Find out which job needs a late purchase line and whether a customer promise is at risk. Nexus supplies the published material plan. The planner skill helps Claude trace its allocations, check quantities and separate an uncovered requirement from a projected shipment delay.
+**One late delivery. Multiple production jobs. Know exactly where the risk lies.**
+
+FactoryEdge Nexus Planner brings AI-powered material requirements planning (MRP) into Claude, turning complex supply and demand relationships into clear, actionable manufacturing intelligence.
+
+A supplier moves delivery from Tuesday to Friday. Two production jobs need the same component on Wednesday. One has enough inventory. The other is six parts short, putting a customer commitment at risk.
+
+Nexus Planner brings that distinction into focus.
+
+- Pinpoint material shortages and the dates they matter.
+- Trace purchase orders through production to customer commitments.
+- Identify which jobs have sufficient material and which need attention.
+- Understand how supplier delays affect projected availability.
+- Get a focused planning brief with supporting data and a practical next step.
+
+**Know what matters. Act sooner. Protect your delivery commitments.**
+
+Connect FactoryEdge Nexus and put your material plan to work in Claude.
+
+*Requires an authorized Nexus connection. Analysis is read-only and based on your published material plan. Planner cannot modify orders, reallocate inventory or reschedule production.*
 
 ## Connect
 
